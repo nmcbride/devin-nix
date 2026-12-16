@@ -1,8 +1,8 @@
 {
   "stable": {
-    "version": "3.17.20",
-    "url": "https://windsurf-stable.codeiumdata.com/linux-x64/stable/5f23852263c16f43cf6a33a07ba31936c70fcf78-ef51555fe33c4fc8a88f2d405bc4aa28/Devin-linux-x64-3.17.20.tar.gz",
-    "sha256": "sha256-GuHlArDEjC7AE2PksyrLGwWwRdrAYwgdQELouFU4mjM="
+    "version": "3.17.21",
+    "url": "https://windsurf-stable.codeiumdata.com/linux-x64/stable/9dee895f488dfc2c5828f933784b48cf246316a5-b75b17258767d2e640ed816ed67d2ef4/Devin-linux-x64-3.17.21.tar.gz",
+    "sha256": "sha256-RssHufuNoRQo0kV84dKmeV7HOfvVbC3Z8tsRY1KnLXQ="
   },
   "next": {
     "version": "3.1.1005+next.296eca6010",
